@@ -13,3 +13,5 @@ method=0  -> naive
 method=1  -> exact_signature_file
 method=2  -> exact_bitslice_signature_file
 method =3 -> query_inverted_file
+
+k = the first k results
